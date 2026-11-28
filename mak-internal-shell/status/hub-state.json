@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T10:04+11:00",
+  "generatedAt": "2026-11-29T10:06+11:00",
   "sample": false,
   "project": {
     "name": "Internal Shell",
@@ -99,7 +99,7 @@
     "resumesAt": null,
     "limits": {
       "fiveHour": {
-        "percentUsed": 2,
+        "percentUsed": 3,
         "resetsAt": "2026-11-29T03:50:00.000Z"
       },
       "sevenDay": {
@@ -111,8 +111,8 @@
     "today": {
       "packetsMerged": 0,
       "points": 0,
-      "tokens": 3534800,
-      "costUsd": 3.58,
+      "tokens": 4982859,
+      "costUsd": 5.4,
       "minutesWaiting": {
         "hub": 0,
         "you": 0,
@@ -122,8 +122,8 @@
     "week": {
       "packetsMerged": 42,
       "points": 219,
-      "tokens": 1741124671,
-      "costUsd": 1567.8,
+      "tokens": 1742572730,
+      "costUsd": 1569.61,
       "minutesWaiting": {
         "hub": 3151,
         "you": 51,
@@ -131,9 +131,9 @@
       }
     },
     "perPoint": {
-      "tokens": 7950341,
+      "tokens": 7956953,
       "minutes": 12,
-      "costUsd": 7.16
+      "costUsd": 7.17
     },
     "daily": [
       {
@@ -217,8 +217,8 @@
       {
         "date": "2026-11-29",
         "points": 0,
-        "tokens": 3534800,
-        "costUsd": 3.58
+        "tokens": 4982859,
+        "costUsd": 5.4
       }
     ],
     "tests": {
@@ -326,8 +326,8 @@
       ],
       "loops": 0,
       "escalations": 0,
-      "tokens": 1073210,
-      "costUsd": 1.28,
+      "tokens": 2521269,
+      "costUsd": 3.1,
       "commits": 0
     }
   ],
