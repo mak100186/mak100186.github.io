@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T10:15+11:00",
+  "generatedAt": "2026-11-29T10:17+11:00",
   "sample": false,
   "project": {
     "name": "Internal Shell",
@@ -99,7 +99,7 @@
     "resumesAt": null,
     "limits": {
       "fiveHour": {
-        "percentUsed": 5,
+        "percentUsed": 6,
         "resetsAt": "2026-11-29T03:50:00.000Z"
       },
       "sevenDay": {
@@ -111,10 +111,10 @@
     "today": {
       "packetsMerged": 0,
       "points": 0,
-      "tokens": 14980394,
-      "costUsd": 14.76,
+      "tokens": 17062583,
+      "costUsd": 16.89,
       "minutesWaiting": {
-        "hub": 0,
+        "hub": 1,
         "you": 0,
         "limit": 0
       }
@@ -122,18 +122,18 @@
     "week": {
       "packetsMerged": 42,
       "points": 219,
-      "tokens": 1752570265,
-      "costUsd": 1578.98,
+      "tokens": 1754652454,
+      "costUsd": 1581.1,
       "minutesWaiting": {
-        "hub": 3151,
+        "hub": 3152,
         "you": 51,
         "limit": 628
       }
     },
     "perPoint": {
-      "tokens": 8002604,
+      "tokens": 8012112,
       "minutes": 12,
-      "costUsd": 7.21
+      "costUsd": 7.22
     },
     "daily": [
       {
@@ -217,8 +217,8 @@
       {
         "date": "2026-11-29",
         "points": 0,
-        "tokens": 14980394,
-        "costUsd": 14.76
+        "tokens": 17062583,
+        "costUsd": 16.89
       }
     ],
     "tests": {
@@ -295,7 +295,7 @@
       "kind": "orchestrated",
       "state": "running",
       "startedAt": "2026-11-29T10:01+11:00",
-      "phase": "Integration",
+      "phase": "Finalizers",
       "items": [
         {
           "id": "SHELL-F-041",
@@ -341,13 +341,23 @@
         {
           "name": "Integration",
           "start": "2026-11-29T10:13+11:00",
+          "end": "2026-11-29T10:15+11:00"
+        },
+        {
+          "name": "Reviewer-Integration",
+          "start": "2026-11-29T10:16+11:00",
+          "end": "2026-11-29T10:16+11:00"
+        },
+        {
+          "name": "Finalizers",
+          "start": "2026-11-29T10:16+11:00",
           "end": null
         }
       ],
       "loops": 0,
       "escalations": 0,
-      "tokens": 6761535,
-      "costUsd": 7.81,
+      "tokens": 8569768,
+      "costUsd": 9.79,
       "commits": 0
     }
   ],
