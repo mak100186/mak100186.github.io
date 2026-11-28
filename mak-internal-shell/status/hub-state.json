@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T10:23+11:00",
+  "generatedAt": "2026-11-29T10:25+11:00",
   "sample": false,
   "project": {
     "name": "Internal Shell",
@@ -116,8 +116,8 @@
     "today": {
       "packetsMerged": 1,
       "points": 3,
-      "tokens": 24855854,
-      "costUsd": 23.64,
+      "tokens": 25161842,
+      "costUsd": 23.83,
       "minutesWaiting": {
         "hub": 1,
         "you": 0,
@@ -127,8 +127,8 @@
     "week": {
       "packetsMerged": 43,
       "points": 222,
-      "tokens": 1762445725,
-      "costUsd": 1587.85,
+      "tokens": 1762751713,
+      "costUsd": 1588.04,
       "minutesWaiting": {
         "hub": 3152,
         "you": 51,
@@ -136,7 +136,7 @@
       }
     },
     "perPoint": {
-      "tokens": 7938945,
+      "tokens": 7940323,
       "minutes": 5,
       "costUsd": 7.15
     },
@@ -222,8 +222,8 @@
       {
         "date": "2026-11-29",
         "points": 3,
-        "tokens": 24855854,
-        "costUsd": 23.64
+        "tokens": 25161842,
+        "costUsd": 23.83
       }
     ],
     "tests": {
