@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T10:01+11:00",
+  "generatedAt": "2026-11-29T10:04+11:00",
   "sample": false,
   "project": {
     "name": "Internal Shell",
@@ -99,7 +99,7 @@
     "resumesAt": null,
     "limits": {
       "fiveHour": {
-        "percentUsed": 1,
+        "percentUsed": 2,
         "resetsAt": "2026-11-29T03:50:00.000Z"
       },
       "sevenDay": {
@@ -111,8 +111,8 @@
     "today": {
       "packetsMerged": 0,
       "points": 0,
-      "tokens": 489499,
-      "costUsd": 0.87,
+      "tokens": 3534800,
+      "costUsd": 3.58,
       "minutesWaiting": {
         "hub": 0,
         "you": 0,
@@ -122,8 +122,8 @@
     "week": {
       "packetsMerged": 42,
       "points": 219,
-      "tokens": 1738079370,
-      "costUsd": 1565.09,
+      "tokens": 1741124671,
+      "costUsd": 1567.8,
       "minutesWaiting": {
         "hub": 3151,
         "you": 51,
@@ -131,9 +131,9 @@
       }
     },
     "perPoint": {
-      "tokens": 7936435,
+      "tokens": 7950341,
       "minutes": 12,
-      "costUsd": 7.15
+      "costUsd": 7.16
     },
     "daily": [
       {
@@ -217,8 +217,8 @@
       {
         "date": "2026-11-29",
         "points": 0,
-        "tokens": 489499,
-        "costUsd": 0.87
+        "tokens": 3534800,
+        "costUsd": 3.58
       }
     ],
     "tests": {
@@ -233,11 +233,54 @@
   "queue": [
     {
       "component": "shell",
-      "packets": []
+      "packets": [
+        {
+          "id": "shell-g26",
+          "kind": "orchestrated",
+          "state": "running",
+          "items": [
+            {
+              "id": "SHELL-F-041",
+              "title": "Saved dashboard layouts survive a new card",
+              "size": 2
+            },
+            {
+              "id": "SHELL-F-040",
+              "title": "Plain make up maps the idp secret file variables",
+              "size": 1
+            }
+          ]
+        },
+        {
+          "id": "shell-b025",
+          "kind": "orchestrated",
+          "state": "held",
+          "items": [
+            {
+              "id": "SHELL-B-025",
+              "title": "Date range field cuts the years at 390 (waits on Blocks K13)",
+              "size": 1
+            }
+          ]
+        }
+      ]
     },
     {
       "component": "idp",
-      "packets": []
+      "packets": [
+        {
+          "id": "idp-pm011",
+          "kind": "orchestrated",
+          "state": "held",
+          "items": [
+            {
+              "id": "IDP-PM-011",
+              "title": "Idp.Api container health check (owner)",
+              "size": 1
+            }
+          ]
+        }
+      ]
     },
     {
       "component": "component-library",
@@ -252,28 +295,39 @@
       "kind": "orchestrated",
       "state": "running",
       "startedAt": "2026-11-29T10:01+11:00",
-      "phase": "",
+      "phase": "Developer",
       "items": [
         {
           "id": "SHELL-F-041",
           "title": "Saved dashboard layouts survive a new card",
           "size": 2,
-          "phase": "",
-          "status": "queued"
+          "phase": "Developer",
+          "status": "running"
         },
         {
           "id": "SHELL-F-040",
           "title": "Plain make up maps the idp secret file variables",
           "size": 1,
-          "phase": "",
-          "status": "queued"
+          "phase": "Developer",
+          "status": "running"
         }
       ],
-      "steps": [],
+      "steps": [
+        {
+          "name": "Developer F-041",
+          "start": "2026-11-29T10:03+11:00",
+          "end": null
+        },
+        {
+          "name": "Developer F-040",
+          "start": "2026-11-29T10:03+11:00",
+          "end": null
+        }
+      ],
       "loops": 0,
       "escalations": 0,
-      "tokens": 0,
-      "costUsd": 0,
+      "tokens": 1073210,
+      "costUsd": 1.28,
       "commits": 0
     }
   ],
