@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T10:13+11:00",
+  "generatedAt": "2026-11-29T10:15+11:00",
   "sample": false,
   "project": {
     "name": "Internal Shell",
@@ -111,8 +111,8 @@
     "today": {
       "packetsMerged": 0,
       "points": 0,
-      "tokens": 13977199,
-      "costUsd": 14.12,
+      "tokens": 14980394,
+      "costUsd": 14.76,
       "minutesWaiting": {
         "hub": 0,
         "you": 0,
@@ -122,8 +122,8 @@
     "week": {
       "packetsMerged": 42,
       "points": 219,
-      "tokens": 1751567070,
-      "costUsd": 1578.33,
+      "tokens": 1752570265,
+      "costUsd": 1578.98,
       "minutesWaiting": {
         "hub": 3151,
         "you": 51,
@@ -131,7 +131,7 @@
       }
     },
     "perPoint": {
-      "tokens": 7998023,
+      "tokens": 8002604,
       "minutes": 12,
       "costUsd": 7.21
     },
@@ -217,8 +217,8 @@
       {
         "date": "2026-11-29",
         "points": 0,
-        "tokens": 13977199,
-        "costUsd": 14.12
+        "tokens": 14980394,
+        "costUsd": 14.76
       }
     ],
     "tests": {
@@ -295,7 +295,7 @@
       "kind": "orchestrated",
       "state": "running",
       "startedAt": "2026-11-29T10:01+11:00",
-      "phase": "Parity",
+      "phase": "Integration",
       "items": [
         {
           "id": "SHELL-F-041",
@@ -337,12 +337,17 @@
           "name": "Parity F-041",
           "start": "2026-11-29T10:07+11:00",
           "end": "2026-11-29T10:12+11:00"
+        },
+        {
+          "name": "Integration",
+          "start": "2026-11-29T10:13+11:00",
+          "end": null
         }
       ],
       "loops": 0,
       "escalations": 0,
-      "tokens": 6031221,
-      "costUsd": 7.32,
+      "tokens": 6761535,
+      "costUsd": 7.81,
       "commits": 0
     }
   ],
