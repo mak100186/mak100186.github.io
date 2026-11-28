@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T10:10+11:00",
+  "generatedAt": "2026-11-29T10:13+11:00",
   "sample": false,
   "project": {
     "name": "Internal Shell",
@@ -111,8 +111,8 @@
     "today": {
       "packetsMerged": 0,
       "points": 0,
-      "tokens": 12220935,
-      "costUsd": 11.8,
+      "tokens": 13977199,
+      "costUsd": 14.12,
       "minutesWaiting": {
         "hub": 0,
         "you": 0,
@@ -122,8 +122,8 @@
     "week": {
       "packetsMerged": 42,
       "points": 219,
-      "tokens": 1749810806,
-      "costUsd": 1576.02,
+      "tokens": 1751567070,
+      "costUsd": 1578.33,
       "minutesWaiting": {
         "hub": 3151,
         "you": 51,
@@ -131,9 +131,9 @@
       }
     },
     "perPoint": {
-      "tokens": 7990004,
+      "tokens": 7998023,
       "minutes": 12,
-      "costUsd": 7.2
+      "costUsd": 7.21
     },
     "daily": [
       {
@@ -217,8 +217,8 @@
       {
         "date": "2026-11-29",
         "points": 0,
-        "tokens": 12220935,
-        "costUsd": 11.8
+        "tokens": 13977199,
+        "costUsd": 14.12
       }
     ],
     "tests": {
@@ -302,7 +302,7 @@
           "title": "Saved dashboard layouts survive a new card",
           "size": 2,
           "phase": "Parity",
-          "status": "running"
+          "status": "pass (stack window r316 closed: playwright-managed ng serve stopped, 4202 free)"
         },
         {
           "id": "SHELL-F-040",
@@ -336,13 +336,13 @@
         {
           "name": "Parity F-041",
           "start": "2026-11-29T10:07+11:00",
-          "end": null
+          "end": "2026-11-29T10:12+11:00"
         }
       ],
       "loops": 0,
       "escalations": 0,
-      "tokens": 4274957,
-      "costUsd": 5,
+      "tokens": 6031221,
+      "costUsd": 7.32,
       "commits": 0
     }
   ],
