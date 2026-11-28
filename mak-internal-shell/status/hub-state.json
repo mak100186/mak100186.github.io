@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-28T23:28+11:00",
+  "generatedAt": "2026-11-29T09:56+11:00",
   "sample": false,
   "project": {
     "name": "Internal Shell",
     "phase": "design round",
     "forecast": {
-      "likely": "2026-11-29",
-      "optimistic": "2026-11-29",
-      "pessimistic": "2026-11-29"
+      "likely": "2026-11-30",
+      "optimistic": "2026-11-30",
+      "pessimistic": "2026-11-30"
     },
     "components": [
       {
@@ -109,39 +109,33 @@
       "parkAtPercent": 90
     },
     "today": {
-      "packetsMerged": 14,
-      "points": 60,
-      "tokens": 759498456,
-      "costUsd": 654.61,
+      "packetsMerged": 0,
+      "points": 0,
+      "tokens": 291239,
+      "costUsd": 0.74,
       "minutesWaiting": {
-        "hub": 52,
+        "hub": 0,
         "you": 0,
-        "limit": 138
+        "limit": 0
       }
     },
     "week": {
-      "packetsMerged": 49,
-      "points": 249,
-      "tokens": 1983212454,
-      "costUsd": 1791.62,
+      "packetsMerged": 42,
+      "points": 219,
+      "tokens": 1737881110,
+      "costUsd": 1564.95,
       "minutesWaiting": {
-        "hub": 3197,
-        "you": 153,
+        "hub": 3151,
+        "you": 51,
         "limit": 628
       }
     },
     "perPoint": {
-      "tokens": 7964709,
-      "minutes": 11,
-      "costUsd": 7.2
+      "tokens": 7935530,
+      "minutes": 12,
+      "costUsd": 7.15
     },
     "daily": [
-      {
-        "date": "2026-11-15",
-        "points": 0,
-        "tokens": 0,
-        "costUsd": 0
-      },
       {
         "date": "2026-11-16",
         "points": 0,
@@ -219,6 +213,12 @@
         "points": 60,
         "tokens": 759498456,
         "costUsd": 654.61
+      },
+      {
+        "date": "2026-11-29",
+        "points": 0,
+        "tokens": 291239,
+        "costUsd": 0.74
       }
     ],
     "tests": {
