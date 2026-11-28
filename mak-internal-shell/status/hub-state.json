@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T10:00+11:00",
+  "generatedAt": "2026-11-29T10:01+11:00",
   "sample": false,
   "project": {
     "name": "Internal Shell",
@@ -95,7 +95,7 @@
     ]
   },
   "hub": {
-    "state": "idle",
+    "state": "running",
     "resumesAt": null,
     "limits": {
       "fiveHour": {
@@ -244,7 +244,39 @@
       "packets": []
     }
   ],
-  "workers": [],
+  "workers": [
+    {
+      "id": "w-59",
+      "packetId": "shell-g26",
+      "component": "shell",
+      "kind": "orchestrated",
+      "state": "running",
+      "startedAt": "2026-11-29T10:01+11:00",
+      "phase": "",
+      "items": [
+        {
+          "id": "SHELL-F-041",
+          "title": "Saved dashboard layouts survive a new card",
+          "size": 2,
+          "phase": "",
+          "status": "queued"
+        },
+        {
+          "id": "SHELL-F-040",
+          "title": "Plain make up maps the idp secret file variables",
+          "size": 1,
+          "phase": "",
+          "status": "queued"
+        }
+      ],
+      "steps": [],
+      "loops": 0,
+      "escalations": 0,
+      "tokens": 0,
+      "costUsd": 0,
+      "commits": 0
+    }
+  ],
   "recent": [
     {
       "packetId": "shell-g25",
