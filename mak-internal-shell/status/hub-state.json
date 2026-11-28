@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T10:34+11:00",
+  "generatedAt": "2026-11-29T10:36+11:00",
   "sample": false,
   "project": {
     "name": "Internal Shell",
@@ -13,7 +13,7 @@
     "components": [
       {
         "name": "shell",
-        "pointsDone": 0,
+        "pointsDone": 3,
         "pointsRemaining": 1,
         "itemsRemaining": 1,
         "state": "waiting"
@@ -21,8 +21,8 @@
       {
         "name": "idp",
         "pointsDone": 0,
-        "pointsRemaining": 0,
-        "itemsRemaining": 0,
+        "pointsRemaining": 1,
+        "itemsRemaining": 1,
         "state": "waiting"
       },
       {
@@ -61,39 +61,33 @@
       },
       {
         "date": "2026-11-29",
-        "done": 0,
-        "total": 1
+        "done": 3,
+        "total": 5
       }
     ],
     "waitingOnPeople": [
       {
         "who": "owner",
-        "what": "Touch dragging of dashboard cards (PM-019)",
-        "ref": "SHELL-PM-019",
-        "since": "2026-11-28T00:00:00Z"
+        "what": "Send designer round 006 (36 rows) and say when the designer is done",
+        "ref": "round-006",
+        "since": "2026-11-29T00:00:00Z"
+      },
+      {
+        "who": "designer",
+        "what": "Round 006 boards, incl. Blocks K13 which frees SHELL-B-025",
+        "ref": "round-006",
+        "since": "2026-11-29T00:00:00Z"
       },
       {
         "who": "owner",
-        "what": "Saved dashboard layouts (PM-014)",
-        "ref": "SHELL-PM-014",
-        "since": "2026-11-28T00:00:00Z"
-      },
-      {
-        "who": "owner",
-        "what": "Idp.Api health check (PM-011)",
+        "what": "Idp.Api container health check",
         "ref": "IDP-PM-011",
-        "since": "2026-11-28T00:00:00Z"
-      },
-      {
-        "who": "owner",
-        "what": "Send the design round (open rows in shell, idp, component-library)",
-        "ref": "Blocks K13",
         "since": "2026-11-28T00:00:00Z"
       }
     ],
     "milestones": [
       {
-        "name": "All built items Done or held",
+        "name": "Tranche v1 closed (all components)",
         "date": "2026-11-28",
         "kind": "actual"
       }
@@ -116,8 +110,8 @@
     "today": {
       "packetsMerged": 1,
       "points": 3,
-      "tokens": 28904905,
-      "costUsd": 26.78,
+      "tokens": 29377276,
+      "costUsd": 27.1,
       "minutesWaiting": {
         "hub": 1,
         "you": 0,
@@ -127,8 +121,8 @@
     "week": {
       "packetsMerged": 43,
       "points": 222,
-      "tokens": 1766494776,
-      "costUsd": 1590.99,
+      "tokens": 1766967147,
+      "costUsd": 1591.31,
       "minutesWaiting": {
         "hub": 3152,
         "you": 51,
@@ -136,7 +130,7 @@
       }
     },
     "perPoint": {
-      "tokens": 7957184,
+      "tokens": 7959311,
       "minutes": 5,
       "costUsd": 7.17
     },
@@ -222,8 +216,8 @@
       {
         "date": "2026-11-29",
         "points": 3,
-        "tokens": 28904905,
-        "costUsd": 26.78
+        "tokens": 29377276,
+        "costUsd": 27.1
       }
     ],
     "tests": {
