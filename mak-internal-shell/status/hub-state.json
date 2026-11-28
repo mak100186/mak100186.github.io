@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T10:17+11:00",
+  "generatedAt": "2026-11-29T10:19+11:00",
   "sample": false,
   "project": {
     "name": "Internal Shell",
@@ -111,8 +111,8 @@
     "today": {
       "packetsMerged": 0,
       "points": 0,
-      "tokens": 17062583,
-      "costUsd": 16.89,
+      "tokens": 19093719,
+      "costUsd": 19.1,
       "minutesWaiting": {
         "hub": 1,
         "you": 0,
@@ -122,8 +122,8 @@
     "week": {
       "packetsMerged": 42,
       "points": 219,
-      "tokens": 1754652454,
-      "costUsd": 1581.1,
+      "tokens": 1756683590,
+      "costUsd": 1583.31,
       "minutesWaiting": {
         "hub": 3152,
         "you": 51,
@@ -131,9 +131,9 @@
       }
     },
     "perPoint": {
-      "tokens": 8012112,
+      "tokens": 8021386,
       "minutes": 12,
-      "costUsd": 7.22
+      "costUsd": 7.23
     },
     "daily": [
       {
@@ -217,8 +217,8 @@
       {
         "date": "2026-11-29",
         "points": 0,
-        "tokens": 17062583,
-        "costUsd": 16.89
+        "tokens": 19093719,
+        "costUsd": 19.1
       }
     ],
     "tests": {
@@ -295,7 +295,7 @@
       "kind": "orchestrated",
       "state": "running",
       "startedAt": "2026-11-29T10:01+11:00",
-      "phase": "Finalizers",
+      "phase": "Finalizers (Reviewer-Integration PASS; 4 Finalizers running: PMBook, Handoff, Changelog+Revision+Runbook, Graphify)",
       "items": [
         {
           "id": "SHELL-F-041",
@@ -352,12 +352,17 @@
           "name": "Finalizers",
           "start": "2026-11-29T10:16+11:00",
           "end": null
+        },
+        {
+          "name": "Finalizers (Reviewer-Integration PASS; 4 Finalizers running: PMBook, Handoff, Changelog+Revision+Runbook, Graphify)",
+          "start": "2026-11-29T10:17+11:00",
+          "end": null
         }
       ],
       "loops": 0,
       "escalations": 0,
-      "tokens": 8569768,
-      "costUsd": 9.79,
+      "tokens": 10600904,
+      "costUsd": 12,
       "commits": 0
     }
   ],
